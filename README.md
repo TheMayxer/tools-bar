@@ -1,12 +1,13 @@
-# tools-bar
-Um mini projeto que eu fiz recentemente e que você pode aplicar em seu jogo
+# Tools-bar
 
-Você pode aplicar mais abas e funções (veja o arquivo example para ver como fazer isso)
-> **Nota**
-> Nota: o codigo pode ser meio mal otimizado, então saiba muito bem o que esta fazendo
+***INSIPIRED IN CODENAME-ENGINE EDITORS BAR***
 
-O codigo foi testado para windows ou desktop (flash ou neko nao funcionam HA)
+A mini project that i did recently and you can use for your games
 
-(ainda sujeito a atualizações)
+You can add more tabs and functions (take a look at the example file so know how to do it)
+
+**Note:** The code may be bad optimized, so know very well what you are doing
+
+The code was tested for windows or desktop (not pretty sure if it works with flash or neko)
 
 <img src="https://i.imgur.com/kmaoH3h.png">
