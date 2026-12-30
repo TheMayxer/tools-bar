@@ -10,7 +10,7 @@ class PlayState extends FlxState
         {
             text: 'Game',
             onClick: [exit_game, apply_fullScreen],
-            namesList: ['FullScreen','Leave Game']
+            namesList: ['Leave Game','FullScreen']
         },
         {
             text: 'Audio',
