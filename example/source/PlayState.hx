@@ -38,11 +38,11 @@ class PlayState extends FlxState
 		if(FlxG.keys.justPressed.I) bar.removeOption(1);
 	}
 
-	static function exit_game() #if desktop Sys.exit(1); #end
-	static function apply_fullScreen() FlxG.fullscreen = !FlxG.fullscreen;
-	static function up_audio() FlxG.sound.volume += 0.1;
-	static function down_audio() FlxG.sound.volume -= 0.1;
-	static function pause_music() FlxG.sound.music.playing ? FlxG.sound.music.pause() : FlxG.sound.music.resume();
-	static function hipotenusa() {trace(2^2 + 4^2);}
-	static function raizQuadrada() {trace('raiz quadrada de 9 = 3');}
+	function exit_game() #if desktop Sys.exit(1); #end
+	function apply_fullScreen() FlxG.fullscreen = !FlxG.fullscreen;
+	function up_audio() FlxG.sound.volume += 0.1;
+	function down_audio() FlxG.sound.volume -= 0.1;
+	function pause_music() FlxG.sound.music.playing ? FlxG.sound.music.pause() : FlxG.sound.music.resume();
+	function hipotenusa() {trace(2^2 + 4^2);}
+	function raizQuadrada() {trace('raiz quadrada de 9 = 3');}
 }
